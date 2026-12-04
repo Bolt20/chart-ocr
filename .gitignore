@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# chart-ocr: bobot model (PaddleOCR / Qwen3-VL), dataset, dan hasil run
+models/
+*.pdparams
+*.pdiparams
+*.pdmodel
+*.safetensors
+*.pt
+*.pth
+*.onnx
+data/
+outputs/
+results/
+
+# Claude Code: jangan ikut ter-commit
+.claude/
+CLAUDE.md
